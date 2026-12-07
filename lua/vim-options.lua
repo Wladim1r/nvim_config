@@ -2,7 +2,7 @@ local keymap = vim.keymap.set
 
 vim.g.mapleader = " "
 
-vim.o.relativenumber = true
+vim.o.relativenumber = false -- false: обычная нумерация от начала файла; true: относительно текущей строки
 vim.o.number = true
 
 vim.opt.tabstop = 4
