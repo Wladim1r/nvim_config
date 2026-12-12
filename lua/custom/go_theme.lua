@@ -31,22 +31,22 @@ local colors = {
 }
 
 -- vim.api.nvim_set_hl(0, "@keyword.import", { fg = colors.import, italic = true, bold = true })
-vim.api.nvim_set_hl(0, "@constant.go", { fg = colors.constVar, italic = true }) -- const
-vim.api.nvim_set_hl(0, "@keyword.type.go", { fg = colors.type, italic = true, bold = true }) -- type
-vim.api.nvim_set_hl(0, "@type.definition.go", { fg = colors.typeName, italic = true, bold = true })
+vim.api.nvim_set_hl(0, "@constant.go", { fg = colors.constVar }) -- const
+vim.api.nvim_set_hl(0, "@keyword.type.go", { fg = colors.type, bold = true }) -- type
+vim.api.nvim_set_hl(0, "@type.definition.go", { fg = colors.typeName, bold = true })
 vim.api.nvim_set_hl(0, "@variable.member.go", { fg = colors.varInStruct })
 -- vim.api.nvim_set_hl(0, "@type.builtin.go", { fg = colors.typeVarInStruct, italic = true })
-vim.api.nvim_set_hl(0, "@function.builtin", { fg = colors.builtinFunc, italic = true })
-vim.api.nvim_set_hl(0, "@function.method.go", { fg = colors.Namefunction, italic = true }) -- function name
+vim.api.nvim_set_hl(0, "@function.builtin", { fg = colors.builtinFunc })
+vim.api.nvim_set_hl(0, "@function.method.go", { fg = colors.Namefunction }) -- function name
 -- vim.api.nvim_set_hl(0, "@function.go", { fg = colors.fu })
 vim.api.nvim_set_hl(0, "@punctuation.delimiter", { fg = colors.punctuation })
 vim.api.nvim_set_hl(0, "@punctuation.bracket", { fg = colors.punctuation })
 -- vim.api.nvim_set_hl(0, "@keyword.function.go", { fg = colors.func, italic = true, bold = true }) -- func
-vim.api.nvim_set_hl(0, "@keyword.go", { fg = colors.conditional, italic = true, bold = true })
+vim.api.nvim_set_hl(0, "@keyword.go", { fg = colors.conditional, bold = true })
 -- vim.api.nvim_set_hl(0, "@keyword.conditional.go", { fg = colors.conditional, italic = true, bold = true })
 -- vim.api.nvim_set_hl(0, "@keyword.return.go", { fg = colors.conditional, italic = true, bold = true })
-vim.api.nvim_set_hl(0, "@keyword.repeat.go", { fg = colors.conditional, italic = true, bold = true })
-vim.api.nvim_set_hl(0, "@keyword.coroutine.go", { fg = colors.conditional, italic = true, bold = true })
+vim.api.nvim_set_hl(0, "@keyword.repeat.go", { fg = colors.conditional, bold = true })
+vim.api.nvim_set_hl(0, "@keyword.coroutine.go", { fg = colors.conditional, bold = true })
 vim.api.nvim_set_hl(0, "@function.method.call.go", { fg = colors.callFunction })
 vim.api.nvim_set_hl(0, "@function.call.go", { fg = colors.callFunc })
 -- vim.api.nvim_set_hl(0, "@number.float.go", { fg = colors.number })
@@ -60,7 +60,7 @@ vim.api.nvim_set_hl(0, "@module.go", { fg = colors.module })
 vim.api.nvim_set_hl(0, "@type.go", { fg = colors.t }) -- entity.name.type.go
 -- vim.api.nvim_set_hl(0, "@constant.builtin", { fg = colors.null_bool, italic = true, bold = true })
 -- vim.api.nvim_set_hl(0, "@boolean.go", { fg = colors.null_bool, italic = true, bold = true })
-vim.api.nvim_set_hl(0, "@include.go", { fg = colors.import, italic = true }) -- entity.name.import.go
+vim.api.nvim_set_hl(0, "@include.go", { fg = colors.import }) -- entity.name.import.go
 vim.api.nvim_set_hl(0, "@punctuation.delimiter", { fg = colors.punctuation }) -- . , :
 -- vim.api.nvim_set_hl(0, "@string.escape", { fg = colors.escape }) -- constant.character.escape.go
 -- vim.api.nvim_set_hl(0, "@string.special", { fg = colors.placeholder }) -- constant.other.placeholder.go
